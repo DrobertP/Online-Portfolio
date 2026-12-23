@@ -126,7 +126,7 @@ export function Footer() {
             </h4>
             <ul className="mt-5 space-y-3 text-sm font-light text-foreground/80">
               <li>drobertalsidpalces@gmail.com</li>
-              <li>+63 906 474 8508</li>
+              <li>+63 993 276 5138</li>
               <li>Panabo City, Philippines</li>
             </ul>
           </div>

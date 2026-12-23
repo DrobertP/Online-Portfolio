@@ -9,7 +9,7 @@ const groups = [
   },
   {
     title: "Tools",
-    items: ["Typescale", "Figma", "Stitch", "Lovable", "Claude", "ChatGPT", "Deepseek"],
+    items: ["Typescale", "Figma", "Stitch", "Lovable", "Claude", "ChatGPT", "Cursor"],
   },
 ];
 
@@ -26,13 +26,11 @@ export function Skills() {
 
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-3">
           {groups.map((g) => (
-            <div key={g.title} className="reveal flex flex-col items-center text-center">
+            <div key={g.title} className="reveal flex flex-col items-center text-center md:last:col-span-2 lg:last:col-span-1">
               <div className="flex items-center gap-4">
-                <span className="h-px w-8 bg-gradient-to-r from-transparent to-silver" />
                 <h3 className="text-xs font-light tracking-[0.3em] uppercase text-foreground">
                   {g.title}
                 </h3>
-                <span className="h-px w-8 bg-gradient-to-r from-silver to-transparent" />
               </div>
               <ul className="mt-6 flex flex-wrap justify-center gap-2">
                 {g.items.map((s) => (

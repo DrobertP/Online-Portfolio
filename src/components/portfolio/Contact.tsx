@@ -43,7 +43,7 @@ export function Contact() {
                 Response time
               </div>
               <p className="mt-2 text-sm font-light leading-relaxed text-foreground">
-                I typically respond within 24 hours. For urgent inquiries, please
+                I typically respond within 2-3 business days. For urgent inquiries, please
                 mention it in the subject.
               </p>
             </div>
@@ -71,7 +71,6 @@ export function Contact() {
               type="submit"
               className="purple-metal-fill group relative mt-2 inline-flex h-12 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-md px-8 text-sm font-light tracking-[0.2em] uppercase text-white transition-all duration-500 hover:-translate-y-0.5"
             >
-              <span className="relative z-10">→</span>
               <span className="relative z-10">{sent ? "Sent · Thank you" : "Send message"}</span>
               <span className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
             </button>

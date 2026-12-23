@@ -58,14 +58,14 @@ export function Navbar() {
         </ul>
 
         <div className="flex items-center gap-3">
-          <button
+          {/* <button
             type="button"
             onClick={toggle}
             aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
             className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-border/60 bg-surface-elevated/60 text-foreground transition-all duration-300 hover:-translate-y-0.5 hover:border-border-bright hover:text-accent"
           >
             {theme === "dark" ? <Moon className="h-4 w-4" /> : <Sun className="h-4 w-4" />}
-          </button>
+          </button> */}
 
           <button
             aria-label="Menu"

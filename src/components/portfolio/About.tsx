@@ -50,7 +50,7 @@ export function About() {
                 key={s.label}
                 className="metallic-border rounded-lg p-4 text-center transition-all duration-500 hover:metallic-border-bright sm:p-6"
               >
-                <div className="metallic-text text-2xl font-light sm:text-3xl">
+                <div className="text-2xl font-light sm:text-3xl">
                   {s.value}
                 </div>
                 <div className="mt-2 text-[10px] tracking-[0.25em] uppercase text-muted-foreground sm:text-xs">
